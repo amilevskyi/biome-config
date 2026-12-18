@@ -1,6 +1,6 @@
 {
   "name": "@amilevskyi/biome-config",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared Biome configuration",
   "license": "MIT",
   "files": ["biome.json"],
