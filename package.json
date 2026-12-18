@@ -1,0 +1,16 @@
+{
+  "name": "@amilevskyi/biome-config",
+  "version": "0.1.0",
+  "description": "Shared Biome configuration",
+  "license": "MIT",
+  "files": ["biome.json"],
+  "exports": {
+    ".": "./biome.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": ">=2.0.0"
+  }
+}
